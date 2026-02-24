@@ -2579,9 +2579,61 @@
   height: 100%;
   display: flex;
   align-items: center;
-  justify-content: center;
-  padding: calc(var(--spacing) * 3) calc(var(--spacing) * 2);
+  justify-content: space-between;
+  padding: calc(var(--spacing) * 3) calc(var(--spacing) * 4);
   box-sizing: border-box;
+  gap: calc(var(--spacing) * 4);
+}
+
+.hero-left {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-mission {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+  border-radius: 16px;
+  padding: calc(var(--spacing) * 3);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  max-width: 500px;
+}
+
+.mission-title {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #333;
+  margin: 0 0 calc(var(--spacing) * 1.5) 0;
+  position: relative;
+  display: inline-block;
+}
+
+.mission-title::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 3px;
+  background: linear-gradient(135deg, #667eea, #764ba2);
+  margin-top: 8px;
+  border-radius: 2px;
+}
+
+.mission-text {
+  font-size: 1.05rem;
+  color: #555;
+  line-height: 1.8;
+  margin: 0;
+  font-weight: 400;
 }
 
 .hero-content {
@@ -3108,6 +3160,21 @@
 
 /* Responsive Design */
 @media (max-width: 992px) {
+  .hero-overlay {
+    flex-direction: column;
+    gap: calc(var(--spacing) * 3);
+  }
+
+  .hero-left,
+  .hero-right {
+    flex: none;
+    width: 100%;
+  }
+
+  .hero-mission {
+    max-width: 100%;
+  }
+
   .hero-title {
     font-size: 2.5rem;
   }
@@ -3123,7 +3190,19 @@
   }
 
   .hero-overlay {
+    flex-direction: column;
     padding: calc(var(--spacing) * 2) calc(var(--spacing) * 1);
+    gap: calc(var(--spacing) * 2);
+  }
+
+  .hero-left,
+  .hero-right {
+    flex: none;
+    width: 100%;
+  }
+
+  .hero-mission {
+    max-width: 100%;
   }
 
   .hero-title {
@@ -3183,7 +3262,23 @@
 
 @media (max-width: 480px) {
   .hero-overlay {
+    flex-direction: column;
     padding: calc(var(--spacing) * 1.5);
+    gap: calc(var(--spacing) * 1.5);
+  }
+
+  .hero-left,
+  .hero-right {
+    flex: none;
+    width: 100%;
+  }
+
+  .mission-title {
+    font-size: 1.4rem;
+  }
+
+  .mission-text {
+    font-size: 0.95rem;
   }
 
   .hero-title {

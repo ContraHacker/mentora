@@ -29,7 +29,7 @@ const Footer = () => {
               <li><Link to="/browse-mentors">Find Mentors</Link></li>
               <li><Link to="/about">How It Works</Link></li>
               <li><a href="#pricing">Pricing</a></li>
-              <li><a href="#stories">Success Stories</a></li>
+              
             </ul>
           </div>
 
@@ -37,11 +37,9 @@ const Footer = () => {
           <div className="footer-section">
             <h4>For Mentors</h4>
             <ul>
-              <li><a href="#become">Become a Mentor</a></li>
-              <li><a href="#dashboard">Mentor Dashboard</a></li>
-              <li><a href="#resources">Resources</a></li>
-              <li><a href="#guidelines">Mentor Guidelines</a></li>
-              <li><a href="#earn">Earn & Grow</a></li>
+              <li><a href="/login">Become a Mentor</a></li>
+              <li><a href="/browse-mentors">Resources</a></li>
+              <li><a href="/">Mentor Guidelines</a></li> 
             </ul>
           </div>
 
@@ -50,10 +48,8 @@ const Footer = () => {
             <h4>Company</h4>
             <ul>
               <li><Link to="/about">About Us</Link></li>
-              <li><a href="#blog">Blog</a></li>
-              <li><a href="#careers">Careers</a></li>
-              <li><a href="#press">Press</a></li>
-              <li><a href="#contact">Contact</a></li>
+              
+              <li><a href="mailto:contact@mentora.com">Contact</a></li>
             </ul>
           </div>
 
@@ -62,7 +58,6 @@ const Footer = () => {
             <h4>Support</h4>
             <ul>
               <li><a href="mailto:support@mentora.com">📧 Contact Support</a></li>
-              <li><a href="#help">Help Center</a></li>
               <li><a href="#privacy">Privacy Policy</a></li>
               <li><a href="#terms">Terms of Service</a></li>
               <li><a href="#community">Community Guidelines</a></li>
@@ -74,16 +69,8 @@ const Footer = () => {
 
         {/* Footer Bottom */}
         <div className="footer-bottom">
-          <p>&copy; {currentYear} Mentora. All rights reserved.</p>
-          <div className="footer-bottom-links">
-            <a href="#privacy">Privacy</a>
-            <span>•</span>
-            <a href="#terms">Terms</a>
-            <span>•</span>
-            <a href="#cookies">Cookies</a>
-            <span>•</span>
-            <a href="#accessibility">Accessibility</a>
-          </div>
+          <p style ={{ color: 'white' }}>&copy; {currentYear} Mentora. All rights reserved.</p>
+          
         </div>
       </div>
     </footer>

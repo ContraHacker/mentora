@@ -80,11 +80,9 @@ const BrowseMentors = () => {
               <p>Sign up or log in to send messages and start your mentoring journey</p>
             </div>
             <div className="prompt-buttons">
-              <button onClick={() => navigate('/login')} className="btn btn-primary">
-                Login
-              </button>
+    
               <button onClick={() => navigate('/signup')} className="btn btn-secondary">
-                Sign Up
+                Join
               </button>
             </div>
           </div>

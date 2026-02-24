@@ -168,11 +168,11 @@ const AdminDashboard = () => {
       <section className="admin-section">
         <h2>Management</h2>
         <div className="admin-links">
-          <a href="/admin-users" className="admin-link">
+          <a href="/admin-users" className="btn btn-secondary ">
             Manage All Users
           </a>
           
-          <a href="/admin-contacts" className="admin-link">
+          <a href="/admin-contacts" className="btn btn-secondary ">
             View All Contacts
           </a>
         </div>
