@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { LuChevronRight } from 'react-icons/lu';
 import { Link } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import api from '../services/api';
@@ -62,9 +63,36 @@ const Home = () => {
     <div className="home-container">
 
       {/* Hero Section */}
-      <section className="hero-section text-white">
+      <section className="hero-section px-4">
 
-        <h1 className='text-4xl'>TST</h1>
+        <div className='relative max-w-max mx-auto'>
+          <h1 className='text-center text-4xl text-white leading-[3rem] tracking-tight font-semibold drop-shadow-sm'>
+            The Simplest Way to Find Tutors Near You
+          </h1>
+            <img src="/crown.png" alt="Crown Icon" className="inline-block w-16 h-16 absolute -top-12 -left-4 -rotate-12" />
+        </div>
+
+        <h2 className='text-center text-xl text-gray-100 mt-8'>
+          Connect with expert tutors in your city and get help with your studies.
+        </h2>
+
+        <div className="flex flex-col sm:flex-row gap-4 justify-center mt-10">
+          <Link to="/browse-mentors" className="bg-white text-green-900 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 text-center transition relative shadow-sm border-2 border-gray-100">
+            Browse Available Tutors
+            <span className='absolute text-white bg-red-600 rounded-full px-2 py-1 text-xs -top-1 -right-3 animate-bounce'>6 Available</span>
+          </Link>
+          <Link to="/signup" className="bg-green-900 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-700 text-center transition underline shadow-sm border-2 border-green-700">
+            Join as a Tutor
+          </Link>
+        </div>
+
+        <ul className="text-white mt-12 space-y-4 text-lg">
+          <li className='flex items-center gap-x-2 leading-snug'><LuChevronRight className="size-6 text-yellow-300" />Connect with experienced tutors in your city.</li>
+          <li className='flex items-center gap-x-2 leading-snug'><LuChevronRight className="size-6 text-yellow-300" />Get contact information on your favorite chat app.</li>
+          <li className='flex items-center gap-x-2 leading-snug'><LuChevronRight className="size-6 text-yellow-300" />Completely free for students! Just sign up and look for tutors.</li>
+        </ul>
+
+        <div className='w-64 border-b-4 border-double h-1 mx-auto mt-8' />
         
       </section>
 
