@@ -10,26 +10,6 @@
   background: linear-gradient(135deg, var(--primary-color) 0%, var(--primary-dark) 100%);
   color: white;
   padding: calc(var(--spacing) * 10) var(--spacing);
-  text-align: center;
-}
-
-.hero-content h1 {
-  font-size: 3rem;
-  color: white;
-  margin-bottom: calc(var(--spacing) * 2);
-}
-
-.hero-content p {
-  font-size: 1.3rem;
-  color: rgba(255, 255, 255, 0.9);
-  margin-bottom: calc(var(--spacing) * 4);
-}
-
-.hero-buttons {
-  display: flex;
-  gap: calc(var(--spacing) * 2);
-  justify-content: center;
-  flex-wrap: wrap;
 }
 
 /* Features Section */
@@ -2557,21 +2537,6 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
-}
-
-/* Hero Section */
-.hero-section {
-  width: 100%;
-  min-height: 100vh;
-  background-size: cover;
-  background-position: center;
-  background-repeat: no-repeat;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 0;
-  position: relative;
-  overflow: hidden;
 }
 
 .hero-overlay {

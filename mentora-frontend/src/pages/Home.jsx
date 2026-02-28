@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import api from '../services/api';
@@ -60,60 +60,12 @@ const Home = () => {
 
   return (
     <div className="home-container">
+
       {/* Hero Section */}
-      <section className="hero-section" style={{
-        backgroundImage: `linear-gradient(135deg, rgba(248, 249, 250, 0.7) 0%, rgba(232, 240, 254, 0.7) 100%), url('/hero-animation.gif')`,
-        backgroundSize: 'cover',
-        backgroundPosition: 'center',
-        backgroundAttachment: 'fixed'
-      }}>
-        <div className="hero-overlay">
-          <div className="hero-left">
-            <div className="hero-content">
-              <h1 className="hero-title" style={{color: 'black'}}>Find Your Perfect Mentor...</h1>
-              <p className="hero-subtitle">
-                
-              </p>
-              <div className="hero-buttons">
-              {!isAuthenticated ? (
-                <>
-                  <Link to="/signup" className="btn btn-primary btn-lg">
-                    Become a Tutor
-                  </Link>
-                  <Link to="/browse-mentors" className="btn btn-outline btn-lg">
-                    Browse Tutor
-                  </Link>
-                </>
-              ) : user.role === 'student' ? (
-                <>
-                  <Link to="/browse-mentors" className="btn btn-primary btn-lg">
-                    Find Your Tutor
-                  </Link>
-                  <Link to="/student-dashboard" className="btn btn-outline btn-lg">
-                    Dashboard
-                  </Link>
-                </>
-              ) : user.role === 'mentor' ? (
-                <Link to="/mentor-dashboard" className="btn btn-primary btn-lg">
-                  Your Dashboard
-                </Link>
-              ) : (
-                <Link to="/admin-dashboard" className="btn btn-primary btn-lg">
-                  Admin Panel
-                </Link>
-              )}
-              </div>
-            </div>
-          </div>
-          <div className="hero-right">
-            <div className="hero-mission">
-              <h2 className="mission-title">Our Mission</h2>
-              <p className="mission-text">
-                At Mentora, we believe that the right guidance can transform lives. Our mission is to bridge the gap between aspiring learners and experienced professionals, creating meaningful mentorship connections that empower students to unlock their full potential. Whether you're navigating your career path, mastering a new skill, or seeking expert advice — we're here to connect you with mentors who truly care about your growth.
-              </p>
-            </div>
-          </div>
-        </div>
+      <section className="hero-section text-white">
+
+        <h1 className='text-4xl'>TST</h1>
+        
       </section>
 
       {/* How It Works Section */}
