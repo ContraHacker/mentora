@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { LuChevronRight } from 'react-icons/lu';
+import { LuBadgeCheck, LuMessageCircle, LuUserCheck } from "react-icons/lu";
 import { Link } from 'react-router-dom';
 import { useAuth } from '../context/AuthContext';
 import api from '../services/api';
@@ -63,33 +63,69 @@ const Home = () => {
     <div className="home-container">
 
       {/* Hero Section */}
-      <section className="hero-section px-4">
+      <section
+        className="px-4 min-h-[75vh] pt-12 pb-2"
+        style = { {
+        backgroundImage: `
+            radial-gradient(circle at 0% 0%, rgba(37, 99, 235, 0.50) 0%, transparent 35%),
+            radial-gradient(circle at 100% 100%, rgba(0, 65, 130, 0.33) 0%, transparent 35%)
+          `,
+        backgroundBlendMode: 'overlay',
+        backgroundRepeat: 'repeat',
+        backgroundSize: '100% 100%'
+      } }
+      >
 
         <div className='relative max-w-max mx-auto'>
-          <h1 className='text-center text-4xl text-white leading-[3rem] tracking-tight font-semibold drop-shadow-sm'>
+          <h1 className='text-center text-4xl leading-[3rem] tracking-tight font-semibold drop-shadow-sm'>
             The Simplest Way to Find Tutors Near You
           </h1>
-            <img src="/crown.png" alt="Crown Icon" className="inline-block w-16 h-16 absolute -top-12 -left-4 -rotate-12" />
+            <img src="/crown.png" alt="Crown Icon" className="inline-block w-16 h-16 absolute -top-11 -left-3 -rotate-12" />
         </div>
 
-        <h2 className='text-center text-xl text-gray-100 mt-8'>
+        <h2 className='text-center text-xl text-gray-700 mt-8'>
           Connect with expert tutors in your city and get help with your studies.
         </h2>
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center mt-10">
-          <Link to="/browse-mentors" className="bg-white text-green-900 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 text-center transition relative shadow-sm border-2 border-gray-100">
+          <Link to="/browse-mentors" className="bg-white text-blue-700 px-6 py-3 rounded-lg font-semibold hover:bg-gray-100 text-center transition relative shadow-sm border-2 border-blue-600">
             Browse Available Tutors
-            <span className='absolute text-white bg-red-600 rounded-full px-2 py-1 text-xs -top-1 -right-3 animate-bounce'>6 Available</span>
+            <span className='absolute text-white bg-red-600 rounded-full px-2 py-1 text-xs -top-1 -right-3 animate-bounce'>9 Available</span>
           </Link>
-          <Link to="/signup" className="bg-green-900 text-white px-6 py-3 rounded-lg font-semibold hover:bg-green-700 text-center transition underline shadow-sm border-2 border-green-700">
+          <Link to="/signup" className="bg-blue-600 text-white px-6 py-3 rounded-lg font-semibold hover:bg-blue-700 text-center transition shadow-sm border-2 border-blue-600">
             Join as a Tutor
           </Link>
         </div>
 
-        <ul className="text-white mt-12 space-y-4 text-lg">
-          <li className='flex items-center gap-x-2 leading-snug'><LuChevronRight className="size-6 text-yellow-300" />Connect with experienced tutors in your city.</li>
-          <li className='flex items-center gap-x-2 leading-snug'><LuChevronRight className="size-6 text-yellow-300" />Get contact information on your favorite chat app.</li>
-          <li className='flex items-center gap-x-2 leading-snug'><LuChevronRight className="size-6 text-yellow-300" />Completely free for students! Just sign up and look for tutors.</li>
+        <ul className="mt-8 space-y-4 bg-white p-5 rounded-xl">
+
+          <li className="flex items-center gap-4 rounded-xl border border-blue-100 bg-blue-50/40 p-4 transition hover:bg-blue-50">
+            <span className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-blue-100 text-blue-600">
+              <LuUserCheck className="size-5" />
+            </span>
+            <p className="leading-snug text-gray-800">
+              Connect with experienced tutors in your city.
+            </p>
+          </li>
+
+          <li className="flex items-center gap-4 rounded-xl border border-indigo-100 bg-indigo-50/40 p-4 transition hover:bg-indigo-50">
+            <span className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-indigo-100 text-indigo-600">
+              <LuMessageCircle className="size-5" />
+            </span>
+            <p className="leading-snug text-gray-800">
+              Get contact information on your favorite chat app.
+            </p>
+          </li>
+
+          <li className="flex items-center gap-4 rounded-xl border border-emerald-100 bg-emerald-50/40 p-4 transition hover:bg-emerald-50">
+            <span className="flex size-10 shrink-0 items-center justify-center rounded-lg bg-emerald-100 text-emerald-600">
+              <LuBadgeCheck className="size-5" />
+            </span>
+            <p className="leading-snug text-gray-800">
+              Completely free for students! Just sign up and look for tutors.
+            </p>
+          </li>
+
         </ul>
 
         <div className='w-64 border-b-4 border-double h-1 mx-auto mt-8' />
